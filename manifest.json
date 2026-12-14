@@ -1,0 +1,17 @@
+{
+  "name": "BoardBill — Boarding Utility & Room Fee Manager",
+  "short_name": "BoardBill",
+  "description": "Track monthly boarding electricity, water bills, and roommate fees.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f8fa",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
